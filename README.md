@@ -89,3 +89,13 @@ Lab #4
 | Status | Complete|
 | Location | https://github.com/Rosepierre/CS2-Rogerblake/tree/main/Cs2/Lab4|
 | Notes | |
+
+Lab #5
+| Name | Value |
+| :--- | :--- |
+| Name | Binary Search Tree |
+| Description ||
+| Due Date | - |
+| Status | Complete|
+| Location | https://github.com/Rosepierre/CS2-Rogerblake/tree/main/Cs2/Lab5|
+| Notes | |
