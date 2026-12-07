@@ -47,6 +47,17 @@ Assignment #3
 | Location | https://github.com/Rosepierre/CS2-Rogerblake/blob/main/Cs2/Homework3/main.cpp |
 | Notes | horse jedi 3|
 
+Assignment #4
+
+| Name | Value |
+| :--- | :--- |
+| Name | Reverse Polish Notation |
+| Description |  |
+| Due Date | - |
+| Status | done |
+| Location | https://github.com/Rosepierre/CS2-Rogerblake/blob/main/Cs2/Homework4/main.cpp |
+| Notes | 
+
 ## Labs 
 
 Lab #1
