@@ -62,7 +62,7 @@ Assignment #5
 
 | Name | Value |
 | :--- | :--- |
-| Name |  |
+| Name | Horse jedi part 4 (THIS IS THE WORD COUNTER PROJECT SORRY I JUST LOVE HORSES AND I HAPPEN TO LOVE JEDI) |
 | Description |  |
 | Due Date | - |
 | Status | done |
