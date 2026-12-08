@@ -19,3 +19,8 @@ int Player::get_health()
 {
     return _pHealth;
 }
+
+void Player::add_to_inventory(string item)
+{
+    _inventory.push_back(item);
+}
