@@ -1,6 +1,8 @@
 #pragma once
-#include <vector>
+#include <iostream>
 #include <string>
+#include <vector>
+#include "Item.h"
 
 using namespace std;
 
@@ -10,12 +12,16 @@ class Player
         string _name = "Unknown Combatant.";
         int _pHealth = 30;
         int _pAttackpower = 10;
-        vector<string> _inventory;
+        vector<Item*> _inventory;
 
     public:
         int attack();
-        void take_damage(int amount);
-        void add_to_inventory(string item);
+        void take_damage(int enemyAttack);
+        void add_to_inventory(Item* item);
         string get_name();
         int get_health();
+
+        void show_inventory();
+        int inventory_size();
+        bool use_item(int index);
 };
