@@ -10,6 +10,16 @@
 | **GitHub Username**         | Rosepierre |
 | **Repository**          | https://github.com/Rosepierre/CS2-Rogerblake |
 
+## Final
+
+| Name | Value |
+| :--- | :--- |
+| Name | The Water's Tomb |
+| Description | horse jedi but eldrich |
+| Due Date | - |
+| Status | done |
+| Location | https://github.com/Rosepierre/CS2-Rogerblake/tree/main/Cs2/Final_Cs2 |
+| Notes | horse jedi 5 |
 
 
 ## Assignments
