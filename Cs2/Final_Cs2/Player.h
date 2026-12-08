@@ -7,7 +7,7 @@ using namespace std;
 class Player
 {
     private:
-        std::string _name = "Unknown Combatant.";
+        string _name = "Unknown Combatant.";
         int _pHealth = 30;
         int _pAttackpower = 10;
         vector<string> _inventory;
