@@ -11,6 +11,8 @@ class Enemy
         int _eAttackpower = 4;
        
     public:
+    Enemy(string name, int health, int attackPower);
+
     int eAttack();
     void eTake_damage(int amount);
     string eGet_name();

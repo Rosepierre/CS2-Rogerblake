@@ -1,5 +1,12 @@
 #include "Enemy.h"
 
+Enemy::Enemy(string name, int health, int attackPower)
+{
+    _name = name;
+    _eHealth = health;
+    _eAttackpower = attackPower;
+}
+
 int Enemy::eAttack()
 {
     return _eAttackpower;
