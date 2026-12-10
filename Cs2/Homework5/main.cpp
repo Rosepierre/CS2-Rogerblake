@@ -2,8 +2,10 @@
 #include <fstream>
 #include <string>
 #include "tree.h"
+#include "word.h"
 
 using namespace std;
+
 int main()
 {
     BST<Word> tree;
@@ -14,7 +16,6 @@ int main()
     cout << "Enter file name: ";
     cin >> filename;
 
-   
     ifstream file(filename);
 
     if (!file)
@@ -23,16 +24,13 @@ int main()
         return 1;
     }
 
-   
     while (file >> word)
     {
-        tree.insert(Word(word));
+        tree.insert(Word(word, 1));
     }
 
-   
     file.close();
 
-   
     cout << "\nWord Frequencies:\n";
     tree.inOrder();
 
